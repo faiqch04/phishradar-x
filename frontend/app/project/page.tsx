@@ -13,7 +13,7 @@ import Link from "next/link";
 const PROJECT_LINKS = {
   github: "https://github.com/faiqch04/phishradar-x",
   report: "/project-report.pdf",
-  presentation: "/project-presentation.pptx",
+  presentation: "/project-presentation-premium.pptx",
   youtube: "#", // Coming soon — real YouTube link to be added after upload
   linkedin: "#", // Coming soon — real LinkedIn post link to be added after posting
 };
