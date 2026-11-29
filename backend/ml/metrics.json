@@ -1,0 +1,26 @@
+{
+  "url_model": {
+    "accuracy": 0.9869,
+    "f1": 0.9854,
+    "precision": 1.0,
+    "recall": 0.9713,
+    "train_samples": 1523,
+    "test_samples": 381
+  },
+  "email_model": {
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "train_samples": 800,
+    "test_samples": 200
+  },
+  "algorithm": "GradientBoostingClassifier",
+  "final_score": "70% ML + 30% rules",
+  "thresholds": {
+    "Safe": "<35",
+    "Suspicious": "35-65",
+    "Phishing": ">65"
+  },
+  "dataset": "programmatic (generated brand-spoof / legitimate patterns + exact official pages) + 300 real phishing URLs from the OpenPhish community feed (ml/fetch_real_data.py)"
+}

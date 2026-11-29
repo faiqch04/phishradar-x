@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family: system-ui, sans-serif; width: 300px; margin: 12px; background: #0b1220; color: #e2e8f0; }
+    h3 { margin: 0 0 8px; } h3 span { color: #38bdf8; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 8px; background: #0284c7; color: #fff; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: .6; }
+    #out { margin-top: 10px; font-size: 13px; white-space: pre-wrap; word-break: break-all; }
+    a { color: #38bdf8; font-size: 12px; }
+    .Phishing { color: #ef4444; } .Suspicious { color: #f59e0b; } .Safe { color: #22c55e; }
+  </style>
+</head>
+<body>
+  <h3>PHISH<span>RADAR X</span></h3>
+  <button id="scan">Scan this page</button>
+  <div id="out"></div>
+  <p><a href="options.html" target="_blank">Settings (API URL + key)</a></p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# PHISHRADAR X — Render blueprint (free tier)
+# In Render: New + > Blueprint > connect the GitHub repo > Apply.
+# Render creates the Postgres database AND the backend service from this file.
+# After that, deploy the frontend on Vercel (see docs/FREE-DEPLOYMENT.md),
+# then come back here and set CORS_ORIGINS to your Vercel URL.
+
+services:
+  - type: web
+    name: phishradar-x-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python ml/train_model.py
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: phishradar-x-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "1440"
+      # Update this after the Vercel deploy, e.g.
+      # https://phishradar-x-frontend.vercel.app
+      - key: CORS_ORIGINS
+        value: http://localhost:3000,http://127.0.0.1:3000
+
+databases:
+  - name: phishradar-x-db
+    databaseName: phishradar
+    user: phishradar
+    plan: free
