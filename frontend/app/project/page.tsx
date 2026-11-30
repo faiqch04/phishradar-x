@@ -14,7 +14,7 @@ const PROJECT_LINKS = {
   github: "https://github.com/faiqch04/phishradar-x",
   report: "/project-report.pdf",
   presentation: "/project-presentation-premium.pptx",
-  youtube: "#", // Coming soon — real YouTube link to be added after upload
+  youtube: "https://youtu.be/99QRwHZJX-o",
   linkedin: "#", // Coming soon — real LinkedIn post link to be added after posting
 };
 
