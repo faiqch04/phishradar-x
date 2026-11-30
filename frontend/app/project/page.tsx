@@ -15,7 +15,7 @@ const PROJECT_LINKS = {
   report: "/project-report.pdf",
   presentation: "/project-presentation-premium.pptx",
   youtube: "https://youtu.be/N5P3KIh-blw",
-  linkedin: "#", // Coming soon — real LinkedIn post link to be added after posting
+  linkedin: "https://lnkd.in/p/gBTjj3DC",
 };
 
 export default function ProjectPage() {
