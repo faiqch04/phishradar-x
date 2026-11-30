@@ -3,8 +3,8 @@ import { useState } from "react";
 import { api, setToken } from "@/lib/api";
 
 export default function Login() {
-  const [email, setEmail] = useState("demo@phishradar.local");
-  const [password, setPassword] = useState("Demo@1234");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [err, setErr] = useState(""); const [loading, setLoading] = useState(false);
   async function submit(e: React.FormEvent) {
     e.preventDefault(); setLoading(true); setErr("");
@@ -18,10 +18,10 @@ export default function Login() {
     <div className="card"><h2>Login</h2>
       {err && <div className="error">{err}</div>}
       <form onSubmit={submit}>
-        <label>Email</label><input value={email} onChange={(e) => setEmail(e.target.value)} required type="email" />
-        <label>Password</label><input value={password} onChange={(e) => setPassword(e.target.value)} required type="password" />
+        <label>Email</label><input value={email} onChange={(e) => setEmail(e.target.value)} required type="email" placeholder="Enter your email" autoComplete="email" />
+        <label>Password</label><input value={password} onChange={(e) => setPassword(e.target.value)} required type="password" placeholder="Enter your password" autoComplete="current-password" />
         <button className="btn" disabled={loading} style={{ width: "100%" }}>{loading ? "Logging in…" : "Login"}</button>
       </form>
-      <p className="muted">Demo account is pre-filled. No account? <a href="/register">Register</a></p>
+      <p className="muted">No account? <a href="/register">Register</a></p>
     </div></div>);
 }
