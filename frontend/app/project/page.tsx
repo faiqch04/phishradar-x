@@ -79,6 +79,11 @@ export default function ProjectPage() {
           order and loading code: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/MODEL_CARD.md" target="_blank" rel="noreferrer"><code>backend/ml/dl/MODEL_CARD.md</code></a> and
           <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/predict_dl.py" target="_blank" rel="noreferrer"><code> backend/ml/dl/predict_dl.py</code></a> in the repository.
         </p>
+        <p className="muted">
+          Training code: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/train_model.py" target="_blank" rel="noreferrer"><code>backend/ml/train_model.py</code></a> (Gradient
+          Boosting) and <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/train_dl.py" target="_blank" rel="noreferrer"><code>backend/ml/train_dl.py</code></a> (Deep Learning
+          MLP). Live scan engine: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/predictor.py" target="_blank" rel="noreferrer"><code>backend/ml/predictor.py</code></a>.
+        </p>
       </div>
 
       <div className="card">
