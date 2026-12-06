@@ -67,10 +67,10 @@ export default function ProjectPage() {
         </p>
         <p className="muted"><b>Models and measured results</b> (held-out test split of the datasets above — test-set numbers, not a claim about arbitrary in-the-wild phishing):</p>
         <ul className="muted">
-          <li><b>Gradient Boosting (URL)</b> — accuracy 0.9869, F1 0.9854 (test 381 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/url_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/url_model.pkl</code></a></li>
-          <li><b>Gradient Boosting (Email)</b> — accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/email_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/email_model.pkl</code></a></li>
-          <li><b>Deep Learning MLP (URL)</b> — neural network 20 → 128 → 64 → output, ReLU + Adam: accuracy 0.9738, F1 0.9709 (test 381 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/dl_url_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_url_mlp.pkl</code></a></li>
-          <li><b>Deep Learning MLP (Email)</b> — same architecture: accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/dl_email_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_email_mlp.pkl</code></a></li>
+          <li><b>Gradient Boosting (URL)</b> — accuracy 0.9869, F1 0.9854 (test 381 rows). Weights: <a href="https://raw.githubusercontent.com/faiqch04/phishradar-x/main/backend/ml/url_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/url_model.pkl</code></a></li>
+          <li><b>Gradient Boosting (Email)</b> — accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://raw.githubusercontent.com/faiqch04/phishradar-x/main/backend/ml/email_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/email_model.pkl</code></a></li>
+          <li><b>Deep Learning MLP (URL)</b> — neural network 20 → 128 → 64 → output, ReLU + Adam: accuracy 0.9738, F1 0.9709 (test 381 rows). Weights: <a href="https://raw.githubusercontent.com/faiqch04/phishradar-x/main/backend/ml/dl/dl_url_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_url_mlp.pkl</code></a></li>
+          <li><b>Deep Learning MLP (Email)</b> — same architecture: accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://raw.githubusercontent.com/faiqch04/phishradar-x/main/backend/ml/dl/dl_email_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_email_mlp.pkl</code></a></li>
         </ul>
         <p className="muted">
           Final live score = 70% Gradient Boosting + 30% heuristic rules, plus live-check bonuses.
