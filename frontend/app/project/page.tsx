@@ -3,6 +3,7 @@ import Link from "next/link";
 /* ============================================================================
    PROJECT LINKS — edit these in ONE place.
    - github:       the public GitHub repository for this project
+   - dataset:      dataset folder in the repository (CSV files + README)
    - report:       project report PDF (served from /public)
    - presentation: presentation PPTX (served from /public)
    - youtube:      presentation voiceover video — PLACEHOLDER until uploaded
@@ -12,6 +13,7 @@ import Link from "next/link";
 ============================================================================ */
 const PROJECT_LINKS = {
   github: "https://github.com/faiqch04/phishradar-x",
+  dataset: "https://github.com/faiqch04/phishradar-x/tree/main/dataset",
   report: "/project-report.pdf",
   presentation: "/project-presentation-premium.pptx",
   youtube: "https://youtu.be/N5P3KIh-blw",
@@ -55,7 +57,7 @@ export default function ProjectPage() {
           attacks). The remaining rows are programmatically generated brand-spoof patterns and
           ordinary URLs, plus exact official brand pages so the models learn that real login pages
           are safe. <b>Email dataset:</b> 1,000 rows (500 legitimate / 500 phishing), programmatically
-          generated. Raw rows ship in the repository under <code>dataset/</code> with a README
+          generated. Raw rows ship in the repository under <a href={PROJECT_LINKS.dataset} target="_blank" rel="noreferrer"><code>dataset/</code></a> with a README
           describing sources and labelling.
         </p>
         <p className="muted">
@@ -94,6 +96,7 @@ export default function ProjectPage() {
         <h3>Project links</h3>
         <ul>
           <li><a href={PROJECT_LINKS.github} target="_blank" rel="noreferrer">GitHub Repository</a> — full source code, dataset and trained model weights</li>
+          <li><a href={PROJECT_LINKS.dataset} target="_blank" rel="noreferrer">Dataset</a> — URL & email datasets (CSV files) with sources and labelling notes</li>
           <li><a href={PROJECT_LINKS.report}>Project Report (PDF)</a> — problem, dataset, architecture, training and results</li>
           <li><a href={PROJECT_LINKS.presentation}>Presentation (PPTX)</a> — slides with voiceover script in the speaker notes</li>
           <li>{PROJECT_LINKS.youtube === "#"
