@@ -63,21 +63,21 @@ export default function ProjectPage() {
         <p className="muted">
           Each URL and email is converted to <b>20 numeric features</b> (length, entropy, brand-spoof
           flags, suspicious keywords, header authentication results, and more) by
-          <code> backend/ml/features.py</code>.
+          <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/features.py" target="_blank" rel="noreferrer"><code> backend/ml/features.py</code></a>.
         </p>
         <p className="muted"><b>Models and measured results</b> (held-out test split of the datasets above — test-set numbers, not a claim about arbitrary in-the-wild phishing):</p>
         <ul className="muted">
-          <li><b>Gradient Boosting (URL)</b> — accuracy 0.9869, F1 0.9854 (test 381 rows). Weights: <code>backend/ml/url_model.pkl</code></li>
-          <li><b>Gradient Boosting (Email)</b> — accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <code>backend/ml/email_model.pkl</code></li>
-          <li><b>Deep Learning MLP (URL)</b> — neural network 20 → 128 → 64 → output, ReLU + Adam: accuracy 0.9738, F1 0.9709 (test 381 rows). Weights: <code>backend/ml/dl/dl_url_mlp.pkl</code></li>
-          <li><b>Deep Learning MLP (Email)</b> — same architecture: accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <code>backend/ml/dl/dl_email_mlp.pkl</code></li>
+          <li><b>Gradient Boosting (URL)</b> — accuracy 0.9869, F1 0.9854 (test 381 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/url_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/url_model.pkl</code></a></li>
+          <li><b>Gradient Boosting (Email)</b> — accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/email_model.pkl" target="_blank" rel="noreferrer"><code>backend/ml/email_model.pkl</code></a></li>
+          <li><b>Deep Learning MLP (URL)</b> — neural network 20 → 128 → 64 → output, ReLU + Adam: accuracy 0.9738, F1 0.9709 (test 381 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/dl_url_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_url_mlp.pkl</code></a></li>
+          <li><b>Deep Learning MLP (Email)</b> — same architecture: accuracy 1.0000, F1 1.0000 (test 200 rows). Weights: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/dl_email_mlp.pkl" target="_blank" rel="noreferrer"><code>backend/ml/dl/dl_email_mlp.pkl</code></a></li>
         </ul>
         <p className="muted">
           Final live score = 70% Gradient Boosting + 30% heuristic rules, plus live-check bonuses.
           The Deep Learning model is shown on every scan as its own named check in the score
           breakdown (display-only — it does not change the final score). Full architecture, feature
-          order and loading code: <code>backend/ml/dl/MODEL_CARD.md</code> and
-          <code> backend/ml/dl/predict_dl.py</code> in the repository.
+          order and loading code: <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/MODEL_CARD.md" target="_blank" rel="noreferrer"><code>backend/ml/dl/MODEL_CARD.md</code></a> and
+          <a href="https://github.com/faiqch04/phishradar-x/blob/main/backend/ml/dl/predict_dl.py" target="_blank" rel="noreferrer"><code> backend/ml/dl/predict_dl.py</code></a> in the repository.
         </p>
       </div>
 
